@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Пътна помощ София 24/7, ОКей Евротранс (концепция)</title>
+<meta name="description" content="Репатрак и пътна помощ в София и региона, 24 часа в денонощието. Репатрак от 50 €, без нощна тарифа. Телефон 088 912 2121. Концепция за нов сайт.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#0B1640">
+<meta property="og:title" content="Спокойно. Идваме. Пътна помощ София, ОКей Евротранс">
+<meta property="og:description" content="Репатрак и пътна помощ в София и региона, денем и нощем.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/tektur-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>/* преди първия кадър, за да не подскача страницата; app.js го маха, ако няма WebGL */
+document.documentElement.className=matchMedia('(prefers-reduced-motion: reduce)').matches||!window.WebGLRenderingContext?'js no-ride':'js ride-on'</script>
+<script src="scene.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Към съдържанието</a>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.1 2.6 9 2l2.2 5.3-2.4 2a13 13 0 0 0 5.9 5.9l2-2.4L22 15l-.6 2.9A3.6 3.6 0 0 1 17.9 21C9.700 21 3 14.300 3 6.100A3.600 3.600 0 0 1 6.100 2.600Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21.500S5 15 5 9.500a7 7 0 0 1 14 0c0 5.500-7 12-7 12Z"/><circle cx="12" cy="9.500" r="2.400" fill="currentColor"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="ОКей Евротранс, Пътна помощ София, начало">
+      <span class="brand-mark" aria-hidden="true">ОК</span>
+      <span class="brand-t"><b>ОКей Евротранс</b><span>Пътна помощ София</span></span>
+    </a>
+    <nav class="nav" aria-label="Основно меню">
+      <a href="#cena">Изчисли цена</a><a href="#uslugi">Услуги</a><a href="#pokritie">Покритие</a><a href="#firmi">За фирми</a><a href="#vaprosi">Въпроси</a><a href="#kontakti">Контакти</a>
+    </nav>
+    <a class="call hdr-call" href="tel:+359889122121"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="sr">Обади се на </span>088 912 2121</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer">Меню</button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Мобилно меню" inert>
+  <a href="#cena">Изчисли цена</a><a href="#uslugi">Услуги и цени</a><a href="#pokritie">Покритие</a><a href="#elektro">Електромобили</a><a href="#firmi">За фирми</a><a href="#vaprosi">Въпроси</a><a href="#kontakti">Контакти</a>
+</nav>
+
+<main id="main">
+
+<section class="ride" id="top" aria-labelledby="h1">
+  <div class="stage" id="stage">
+    <svg class="fallback" viewBox="0 0 800 300" aria-hidden="true"><path d="M0 250h800" stroke="#fff" stroke-width="4" stroke-dasharray="46 30"/><path d="M150 168h330l-6 22H144zM500 92h84l34 48 10 12v50H500z" fill="#DFE7F5"/><path d="M590 104l26 36h-44v-36z" fill="#0B1640"/><path d="M190 150c4-18 30-20 52-24 18-22 34-32 62-32 34 0 52 14 72 34 30 4 50 10 52 26l-2 12H188z" fill="#C2303A"/><path d="M262 126c12-14 24-20 42-20v20zm50-20c24 0 36 8 48 20h-48z" fill="#0B1640"/><g fill="#05091d" stroke="#DFE7F5" stroke-width="6"><circle cx="234" cy="206" r="24"/><circle cx="570" cy="206" r="24"/></g><path d="M506 84h50" stroke="#DFFF2B" stroke-width="10"/></svg>
+    <div class="wrap stage-in">
+      <div class="intro" id="intro">
+        <h1 id="h1">Спокойно. <br>Идваме.</h1>
+        <p>Пътна помощ и репатрак в София, 24 часа в денонощието. Пристигаме за 15 до 30 минути, в пиков час до 40.</p>
+        <div class="intro-cta">
+          <a class="call call-xl" href="tel:+359889122121"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Обади се <b>088 912 2121</b></span></a>
+          <a class="ghost" href="#cena">Виж колко ще струва</a>
+        </div>
+      </div>
+      <ol class="steps" id="steps" aria-label="Как работим">
+        <li class="plate"><span class="plate-n" aria-hidden="true">1</span><div><h2>Обаждаш се</h2><p>Вдига жив оператор, денем и нощем. Кажи къде си, какво се случи и каква е колата.</p></div></li>
+        <li class="plate"><span class="plate-n" aria-hidden="true">2</span><div><h2>Чуваш цената</h2><p>Казваме я, преди камионът да тръгне. Нощем и на празник е същата.</p></div></li>
+        <li class="plate"><span class="plate-n" aria-hidden="true">3</span><div><h2>Качваме колата</h2><p>Специализирана платформа до 3,5 тона. По пътя колата ти е застрахована.</p></div></li>
+        <li class="plate"><span class="plate-n" aria-hidden="true">4</span><div><h2>Плащаш с карта</h2><p>ПОС терминал на място, касов бон и фактура.</p></div></li>
+      </ol>
+    </div>
+    <div class="scene-tag"><span>Примерна анимация</span><button type="button" class="pause">Спри движението</button></div>
+    <p class="scroll-cue" id="cue" aria-hidden="true">Скролвай<span>, идваме към теб</span></p>
+  </div>
+</section>
+
+<section class="calc" id="cena" aria-labelledby="cena-h">
+  <div class="calc-stage" id="labStage"><div class="scene-tag"><span>Примерна сцена</span><button type="button" class="pause">Спри движението</button></div></div>
+  <div class="calc-panel">
+    <h2 id="cena-h">Колко ще струва?</h2>
+    <form id="calc" novalidate>
+      <fieldset>
+        <legend>Какво се случи?</legend>
+        <div class="opts">
+          <label><input type="radio" name="what" value="tow" checked><span>Колата не върви</span></label>
+          <label><input type="radio" name="what" value="jump"><span>Не пали, иска ток</span></label>
+          <label><input type="radio" name="what" value="battery"><span>Трябва нов акумулатор</span></label>
+          <label><input type="radio" name="what" value="tyre"><span>Спуках гума</span></label>
+          <label><input type="radio" name="what" value="fuel"><span>Свърши ми горивото</span></label>
+          <label><input type="radio" name="what" value="ev"><span>Електромобил</span></label>
+          <label><input type="radio" name="what" value="ditch"><span>В канавка, кал или сняг съм</span></label>
+          <label><input type="radio" name="what" value="kat"><span>Превоз до КАТ</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Къде си?</legend>
+        <div class="opts opts-place">
+          <label><input type="radio" name="where" value="sofia" checked><span>София и Околовръстния</span></label>
+          <label><input type="radio" name="where" value="road"><span>На магистрала</span></label>
+          <label><input type="radio" name="where" value="town"><span>Друг град или село</span></label>
+          <label><input type="radio" name="where" value="bansko"><span>Банско и региона</span></label>
+        </div>
+        <div class="sub" id="subRoad" hidden>
+          <label for="road">Коя магистрала?</label>
+          <select id="road"><option>АМ Тракия</option><option>АМ Хемус</option><option>АМ Струма</option></select>
+        </div>
+        <div class="sub" id="subTown" hidden>
+          <label for="town">Къде по-точно?</label>
+          <select id="town"><option>Божурище</option><option>Ботевград</option><option>Драгоман</option><option>Елин Пелин</option><option>Ихтиман</option><option>Костинброд</option><option>Нови хан</option><option>Перник</option><option>Самоков</option><option>Сливница</option><option value="">Друго място</option></select>
+        </div>
+        <div class="sub" id="subBansko" hidden>
+          <label for="bansko">Къде по-точно?</label>
+          <select id="bansko"><option>Банско</option><option>Разлог</option><option>Добринище</option></select>
+        </div>
+        <div class="sub" id="subKm" hidden>
+          <label for="km">Километри извън София: <output id="kmOut" for="km">30</output></label>
+          <input type="range" id="km" min="5" max="200" step="5" value="30">
+        </div>
+        <button class="geo" type="button" id="geo"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Добави точната ми локация</span></button>
+        <p class="geo-st" id="geoSt" role="status"></p>
+      </fieldset>
+    </form>
+    <div class="result" id="result">
+      <div class="result-top" aria-live="polite" aria-atomic="true">
+        <p class="result-what" id="resWhat">Репатрак в София</p>
+        <p class="result-price" id="resPrice">от 50&nbsp;€</p>
+        <p class="result-sub" id="resSub">Пристигаме за 15 до 30 минути, в пиков час до 40.</p>
+      </div>
+      <p class="result-note">Цената е ориентировъчна, с ДДС. Точната сума ти казваме по телефона, преди да тръгнем.</p>
+      <a class="call" href="tel:+359889122121"><svg aria-hidden="true"><use href="#i-phone"/></svg>Обади се и потвърди</a>
+      <button class="ghost" type="button" id="msgBtn" aria-expanded="false" aria-controls="msg">Подготви съобщение</button>
+      <div class="msg" id="msg" hidden>
+        <label for="car">Кола и номер (по желание)</label>
+        <input id="car" type="text" autocomplete="off" placeholder="напр. сив Голф, CB 1234 AB">
+        <label for="msgText">Текстът е готов</label>
+        <textarea id="msgText" rows="6" readonly></textarea>
+        <div class="msg-act"><button class="solid" type="button" id="copy">Копирай текста</button><button class="ghost" type="button" id="send">Изпрати (демо)</button></div>
+        <p class="status" id="msgSt" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="clock" id="nosht" aria-labelledby="clock-h">
+  <div class="wrap clock-in">
+    <div class="clock-copy">
+      <h2 id="clock-h">Плъзни часа. <br>Цената не мърда.</h2>
+      <p>Нямаме нощна тарифа. Не доплащаш в почивен ден, нито на празник.</p>
+    </div>
+    <div class="clock-read"><p class="clock-time"><span id="ckDay">Сряда</span>, <span id="ckTime">02:40</span></p><p class="clock-price">от 50&nbsp;€</p><p class="clock-l">репатрак в София</p></div>
+    <svg class="arc" viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 230C250 10 750 10 1000 230" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="14 12" vector-effect="non-scaling-stroke"/></svg>
+    <i class="orb" id="orb" aria-hidden="true"></i>
+    <div class="clock-ctl">
+      <label for="ck">Час от денонощието</label>
+      <input type="range" id="ck" min="0" max="1430" step="10" value="160">
+      <div class="seg" role="group" aria-label="Ден"><button type="button" data-d="Сряда" aria-pressed="true">Делник</button><button type="button" data-d="Неделя" aria-pressed="false">Почивен ден</button><button type="button" data-d="Нова година" aria-pressed="false">Празник</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="uslugi" aria-labelledby="us-h">
+  <div class="wrap board-grid">
+    <div class="board-side">
+      <h2 id="us-h">Услуги и цени</h2>
+      <p>Всички цени са с ДДС и са ориентировъчни. Крайната я потвърждаваме, преди да тръгнем.</p>
+    </div>
+    <div class="board-more">
+      <h3>Правим още</h3>
+      <ul class="plain">
+        <li>Вдигаме коли от подземни гаражи с ниска платформа</li>
+        <li>Вадим от канавка, кал и сняг</li>
+        <li>Превозваме коли без номера, мотори и бусове</li>
+        <li>Прибираме коли от чужбина</li>
+        <li>Караме до партньорския сервиз R AUTO SOFIA: безплатен оглед, приоритетен прием, труд от 40&nbsp;€</li>
+      </ul>
+    </div>
+    <div class="board">
+      <ul id="board">
+        <li><a href="#cena" data-what="tow" data-where="sofia"><span>Репатрак в София</span><b>от 50&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="kat" data-where="sofia"><span>Репатрак до КАТ</span><b>от 50&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="jump" data-where="sofia"><span>Подаване на ток</span><b>от 40&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="battery" data-where="sofia"><span>Смяна на акумулатор <small>плюс акумулатора</small></span><b>от 40&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="tyre" data-where="sofia"><span>Смяна на гума</span><b>от 55&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="fuel" data-where="sofia"><span>Доставка на гориво <small>плюс горивото</small></span><b>от 50&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="ev" data-where="sofia"><span>Електромобил</span><b>от 80&nbsp;€</b></a></li>
+        <li><a href="#cena" data-what="tow" data-where="town"><span>Извън София <small>плюс от 0,90&nbsp;€ на километър</small></span><b>от 80&nbsp;€</b></a></li>
+        <li><a href="#firmi"><span>Абонамент за фирми</span><b>по договаряне</b></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec cover" id="pokritie" aria-labelledby="po-h">
+  <div class="wrap cover-grid">
+    <div class="cover-copy">
+      <h2 id="po-h">Цяла София и пътищата около нея</h2>
+      <p>Караме из всички квартали, по Околовръстния, Цариградско шосе, Северната скоростна тангента и магистралите Тракия, Хемус и Струма. В Банско имаме постоянен камион, който покрива и Разлог, и Добринище.</p>
+      <p class="cover-hint" id="coverHint">Избери място и виж цената до там.</p>
+      <div class="towns" id="towns"></div>
+      <a class="solid" id="coverGo" href="#cena" hidden>Виж цената</a>
+    </div>
+    <figure class="map">
+      <svg id="map" viewBox="0 0 560 840" role="img" aria-label="Схема на покритието: София в центъра, магистралите Хемус, Тракия и Струма, градовете в региона и Банско на юг"></svg>
+      <figcaption>Схема за ориентация, не е навигационна карта.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="duo" aria-label="Електромобили и фирми">
+  <div class="duo-ev" id="elektro">
+    <div class="duo-in">
+      <h2>Електромобил? Имаме платформа за него.</h2>
+      <p>За електромобили пращаме специална платформа. Цената е от 80&nbsp;€. Кажи модела, когато се обадиш, за да дойде правилният камион.</p>
+      <a class="ghost" href="#cena" data-what="ev" data-where="sofia">Изчисли цената</a>
+    </div>
+    <div class="ev-shot" id="evShot"><p class="scene-tag">Примерна сцена</p></div>
+  </div>
+  <div class="duo-b2b" id="firmi">
+    <div class="duo-in">
+      <h2>Фирмени коли на абонамент</h2>
+      <p>Условията са по договаряне. Издаваме фактура.</p>
+      <form id="b2b" novalidate>
+        <div class="fld"><label for="b-name">Фирма</label><input id="b-name" type="text" autocomplete="organization" required><p class="err" id="b-name-e"></p></div>
+        <div class="fld"><label for="b-tel">Телефон</label><input id="b-tel" type="tel" inputmode="tel" autocomplete="tel" required><p class="err" id="b-tel-e"></p></div>
+        <div class="fld"><label for="b-n">Брой автомобили</label><input id="b-n" type="number" inputmode="numeric" min="1" required><p class="err" id="b-n-e"></p></div>
+        <button class="solid" type="submit">Поискай оферта</button>
+        <p class="demo-note">Формата е демо. Нищо не се изпраща.</p>
+        <p class="status" id="b-st" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec who" id="koi" aria-labelledby="koi-h">
+  <div class="wrap">
+    <h2 id="koi-h">Кой идва при теб</h2>
+    <dl class="facts">
+      <div class="big"><dt>На пътя от</dt><dd>2007 г.</dd></div>
+      <div class="big"><dt>Специализирани камиони</dt><dd>10</dd></div>
+      <div class="big"><dt>Екипи едновременно в София</dt><dd>поне 5</dd></div>
+      <div><dt>Застраховка</dt><dd>ЧМР застраховка на колата, докато я превозваме</dd></div>
+      <div><dt>Екипите</dt><dd>С GPS проследяване</dd></div>
+      <div><dt>Плащане</dt><dd>С карта на място, с касов бон и фактура</dd></div>
+      <div><dt>Лиценз</dt><dd>ИААА № 42-00102 от 06.07.2021</dd></div>
+    </dl>
+    <div class="quotes">
+      <h3>Какво пишат в Google</h3>
+      <blockquote><p>„Топ цена, професионализъм и добро отношение.“</p><footer>Veso A., октомври 2026</footer></blockquote>
+      <blockquote><p>„Бърз. Точен. Може да се плаща с карта. Препоръчвам !“</p><footer>Harry C., септември 2026</footer></blockquote>
+      <blockquote><p>„Страхотни, бързи и коректни! Много съм доволна от помощта и горещо препоръчвам.“</p><footer>Hristina N., септември 2026</footer></blockquote>
+      <a class="txt" href="https://www.google.com/maps?cid=15659977364132498401" target="_blank" rel="noopener noreferrer">Прочети всички отзиви в Google<span class="sr"> (отваря се в нов раздел)</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="vaprosi" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Преди да звъннеш</h2>
+    <div>
+      <details open><summary>За колко време идвате?</summary><p>В София обикновено за 15 до 30 минути. В пиков час може да стане до 40. Когато се обадиш, попитай за точното време.</p></details>
+      <details><summary>Какво да кажа по телефона?</summary><p>Къде си, какво се случи и каква е колата. Ако не знаеш адреса, <a href="#geo">добави локацията си</a> и ни прочети координатите.</p></details>
+      <details><summary>Ще платя ли повече през нощта?</summary><p>Не. Цената е същата нощем, в почивни дни и на празници.</p></details>
+      <details><summary>Мога ли да платя с карта?</summary><p>Да. Екипът носи ПОС терминал. Получаваш касов бон и фактура.</p></details>
+      <details><summary>Колата ми застрахована ли е, докато я возите?</summary><p>Да. Имаме ЧМР застраховка, която покрива превозваната кола.</p></details>
+      <details><summary>Колата е в подземен гараж. Ще влезете ли?</summary><p>Имаме ниска платформа за подземни паркинги. Кажи ни височината на входа, ако я знаеш.</p></details>
+      <details><summary>Можете ли да я закарате направо на сервиз?</summary><p>Да. Партньорският ни сервиз R AUTO SOFIA прави безплатен оглед и приема с предимство. Трудът е от 40&nbsp;€.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="end" id="kontakti" aria-labelledby="end-h">
+  <div class="wrap">
+    <h2 id="end-h">Запази номера, преди да ти потрябва</h2>
+    <a class="end-tel" href="tel:+359889122121"><span class="sr">Обади се на </span>088 912 2121</a>
+    <button class="ghost" type="button" id="vcf">Запази в контактите</button>
+    <dl class="contacts">
+      <div><dt>Имейл</dt><dd><a href="mailto:info@patnapomoshtsofia.bg">info@patnapomoshtsofia.bg</a></dd></div>
+      <div><dt>Адрес</dt><dd>ул. Одрин 89, 1303 София</dd></div>
+      <div><dt>Работно време</dt><dd>24 часа, всеки ден</dd></div>
+      <div><dt>Намери ни</dt><dd><a href="https://www.facebook.com/asistansesofiq" target="_blank" rel="noopener noreferrer">Facebook</a> <a href="https://www.tiktok.com/@sofiaassistance" target="_blank" rel="noopener noreferrer">TikTok</a> <a href="https://www.google.com/maps?cid=15659977364132498401" target="_blank" rel="noopener noreferrer">Google Maps</a> <a href="https://play.google.com/store/apps/details?id=bg.patnapomoshtsofia.app" target="_blank" rel="noopener noreferrer">Android приложение</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <p>О КЕЙ ЕВРОТРАНС ЕООД, ЕИК 175437148. Лиценз ИААА № 42-00102 от 06.07.2021.</p>
+    <p>Това е концепция за нов сайт от студио vrozex. Официалният сайт е <a href="https://patnapomoshtsofia.bg/" rel="noopener noreferrer">patnapomoshtsofia.bg</a>. Телефонът е истински, формите са демо и не изпращат нищо.</p>
+  </div>
+</footer>
+
+<div class="bar" id="bar">
+  <p class="bar-price" id="barPrice" hidden></p>
+  <a class="call" href="tel:+359889122121"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Обади се <b>088 912 2121</b></span></a>
+</div>
+<noscript><style>.ride{height:auto}.steps{position:static}</style></noscript>
+</body>
+</html>
